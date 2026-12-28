@@ -27,7 +27,7 @@ Optional desktop controls: **A/D** or **←/→** to move, **Space/J** to fire,
 In repository **Settings → Pages**, choose **Deploy from a branch**, then
 **main** and **/(root)**, and save. The expected address is:
 
-https://mikesheer001-source.github.io/-void-invaders/
+https://mikesheer001-source.github.io/void-invaders/
 
 ## Verify
 
